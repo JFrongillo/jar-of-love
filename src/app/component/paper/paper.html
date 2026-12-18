@@ -1,0 +1,24 @@
+<div
+  class="paper-card"
+  [class.unfolded]="unfolded"
+  [style.backgroundColor]="colors[note.color]"
+>
+  <div class="fold-line" aria-hidden="true"></div>
+
+  <div
+    class="paper-content"
+    [attr.aria-hidden]="!unfolded"
+  >
+    <span class="heart">♥</span>
+
+    <p>{{ note.message }}</p>
+
+    <button
+      type="button"
+      [disabled]="!unfolded"
+      (click)="closed.emit()"
+    >
+      Another note ♥
+    </button>
+  </div>
+</div>

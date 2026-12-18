@@ -1,0 +1,81 @@
+
+[
+  {
+    "id": 1,
+    "color": "pink",
+    "category": "love",
+    "message": "You are my favorite person."
+  },
+  {
+    "id": 2,
+    "color": "blue",
+    "category": "memories",
+    "message": "Every moment with you is special."
+  },
+  {
+    "id": 3,
+    "color": "yellow",
+    "category": "encouragement",
+    "message": "I am so proud of you."
+  },
+  {
+    "id": 4,
+    "color": "green",
+    "category": "gratitude",
+    "message": "Thank you for always being there for me."
+  },
+  {
+    "id": 5,
+    "color": "pink",
+    "category": "love",
+    "message": "You're the sun to my moon"
+  },
+  {
+    "id": 6,
+    "color": "pink",
+    "category": "love",
+    "message": "You're the Stitch to my Angel"
+  },
+  {
+    "id": 7,
+    "color": "pink",
+    "category": "love",
+    "message": "Your eyes are as beautiful as Hessonites"
+  },
+  {
+    "id": 8,
+    "color": "pink",
+    "category": "love",
+    "message": "You're the best girl I could ever ask for"
+  },
+  {
+    "id": 9,
+    "color": "green",
+    "category": "gratitude",
+    "message": "Our family feels complete with you in it"
+  },
+  {
+    "id": 10,
+    "color": "purple",
+    "category": "christmas",
+    "message": "Merry Christmas! I love you!"
+  },
+  {
+    "id": 11,
+    "color": "pink",
+    "category": "love",
+    "message": "I love you so much"
+  },
+  {
+    "id": 12,
+    "color": "yellow",
+    "category": "encouragement",
+    "message": "You are worth it!"
+  },
+  {
+    "id": 13,
+    "color": "pink",
+    "category": "love",
+    "message": "Your kiss is like ecstacy"
+  }
+]

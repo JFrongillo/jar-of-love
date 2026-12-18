@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { LoveNotesComponent } from './component/love-notes-component/love-notes-component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [LoveNotesComponent],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

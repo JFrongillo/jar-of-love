@@ -1,0 +1,137 @@
+<button
+  type="button"
+  class="jar-button"
+  [class.is-open]="isOpen"
+  [class.is-extracting]="isExtracting"
+  [class.is-unfolding]="isUnfolding"
+  [disabled]="isOpen"
+  aria-label="Pick a love note"
+  (click)="jarClicked.emit()"
+>
+  <svg
+    viewBox="0 0 320 342"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <defs>
+      <clipPath id="jar-interior">
+        <path
+          d="M78 66 H242 Q251 66 251 81 V280
+             Q251 309 222 309 H98
+             Q69 309 69 280 V81
+             Q69 66 78 66 Z"
+        />
+      </clipPath>
+    </defs>
+
+    <!-- Jar background -->
+    <path
+      d="M78 66 H242 Q251 66 251 81 V280
+         Q251 309 222 309 H98
+         Q69 309 69 280 V81
+         Q69 66 78 66 Z"
+      fill="#C5E3F4"
+      fill-opacity="0.24"
+    />
+
+    <!-- Folded paper slips -->
+    <g clip-path="url(#jar-interior)">
+      @for (paper of papers; track paper.id) {
+        <rect
+          [attr.x]="paper.x"
+          [attr.y]="paper.y"
+          width="34"
+          height="22"
+          rx="3"
+          [attr.fill]="paper.color"
+          stroke="white"
+          stroke-width="1.4"
+          [attr.transform]="
+            'rotate(' + paper.rotation + ' ' +
+            (paper.x + 17) + ' ' +
+            (paper.y + 11) + ')'
+          "
+        />
+      }
+    </g>
+
+    <!-- Transparent glass overlay -->
+    <path
+      d="M78 66 H242 Q251 66 251 81 V280
+         Q251 309 222 309 H98
+         Q69 309 69 280 V81
+         Q69 66 78 66 Z"
+      fill="#D8F1FF"
+      fill-opacity="0.10"
+      stroke="#9CBCCC"
+      stroke-width="3"
+    />
+
+    <!-- Glass reflection -->
+    <path
+      d="M83 93 V276 Q83 290 94 296"
+      fill="none"
+      stroke="white"
+      stroke-width="9"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+
+    <!-- Animated paper leaving the jar -->
+<g class="flying-note">
+  <rect
+    x="143"
+    y="155"
+    width="42"
+    height="25"
+    rx="3"
+    [attr.fill]="noteColor"
+    stroke="#FFFFFF"
+    stroke-width="1.5"
+  />
+
+  <path
+    d="M143 167 H185"
+    stroke="#D68C9C"
+    stroke-width="1"
+    stroke-dasharray="3 2"
+  />
+</g>
+
+<!-- Existing lid -->
+<g class="jar-lid">
+  <rect
+    x="73"
+    y="53"
+    width="174"
+    height="22"
+    rx="6"
+    fill="#C6B0A3"
+  />
+  <rect
+    x="79"
+    y="43"
+    width="162"
+    height="15"
+    rx="5"
+    fill="#D8C3B4"
+  />
+</g>
+
+    <!-- Lid -->
+    <g class="jar-lid">
+      <rect
+        x="73" y="53"
+        width="174" height="22"
+        rx="6"
+        fill="#C6B0A3"
+      />
+      <rect
+        x="79" y="43"
+        width="162" height="15"
+        rx="5"
+        fill="#D8C3B4"
+      />
+    </g>
+  </svg>
+</button>

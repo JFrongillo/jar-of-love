@@ -1,0 +1,17 @@
+<div class="love-notes-scene">
+  <app-love-jar
+    [phase]="phase()"
+    [noteColor]="colors[selectedNote()?.color ?? 'pink']"
+    (jarClicked)="selectRandomNote()" 
+  />
+
+  @if (selectedNote(); as note) {
+    @if (phase() === 'unfolding' || phase() === 'reading') {
+      <app-paper
+        [note]="note"
+        [unfolded]="phase() === 'reading'"
+        (closed)="reset()"
+      />
+    }
+  }
+</div>

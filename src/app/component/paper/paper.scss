@@ -1,0 +1,80 @@
+:host {
+  position: absolute;
+  top: 34px;
+  left: 50%;
+  width: min(90vw, 320px);
+  transform: translateX(-50%);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.paper-card {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 230px;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+
+  transform-origin: top center;
+  transform: scale(0.13, 0.08) rotate(-5deg);
+
+  transition:
+    transform 650ms ease-in-out,
+    border-radius 650ms ease-in-out;
+}
+
+.paper-card.unfolded {
+  transform: scale(1) rotate(0deg);
+  pointer-events: auto;
+}
+
+.fold-line {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  border-top: 1px dashed rgba(100, 70, 70, 0.3);
+}
+
+.paper-content {
+  position: relative;
+  z-index: 1;
+  opacity: 0;
+  text-align: center;
+
+  transition: opacity 250ms ease;
+}
+
+.paper-card.unfolded .paper-content {
+  opacity: 1;
+  transition-delay: 450ms;
+}
+
+.heart {
+  font-size: 24px;
+  color: #a35769;
+}
+
+p {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #553f4c;
+}
+
+button {
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  background: #fff9f5;
+  color: #8a5262;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .paper-card,
+  .paper-content {
+    transition: none;
+  }
+}
