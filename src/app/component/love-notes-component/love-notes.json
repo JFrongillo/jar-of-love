@@ -77,5 +77,119 @@
     "color": "pink",
     "category": "love",
     "message": "Your kiss is like ecstacy"
+  }, 
+    {
+    "id": 14,
+    "color": "purple",
+    "category": "christmas",
+    "message": "Feliz Navidad!"
+  },
+  {
+    "id": 15,
+    "color": "yellow",
+    "category": "encouragement",
+    "message": "You're Amazing!"
+  },
+  {
+    "id": 16,
+    "color": "yellow",
+    "category": "encouragement",
+    "message": "You got this!"
+  },
+  {
+    "id": 17,
+    "color": "pink",
+    "category": "love",
+    "message": "You are best thing that ever happened to me!"
+  },
+  {
+    "id": 18,
+    "color": "pink",
+    "category": "love",
+    "message": "If I could choose anyone in the world, I'd still choose you."
+  },
+  {
+    "id": 19,
+    "color": "pink",
+    "category": "love",
+    "message": "You're my favorite hello and my hardest goodbye."
+  },
+  {
+    "id": 20,
+    "color": "green",
+    "category": "gratitude",
+    "message": "Thank you for making my life brighter just by being in it."
+  },
+  {
+    "id": 21,
+    "color": "yellow",
+    "category": "encouragement",
+    "message": "Even on your hardest days, you are more than enough."
+  },
+  {
+    "id": 22,
+    "color": "pink",
+    "category": "love",
+    "message": "Home isn't a place. It's wherever you are."
+  },
+  {
+    "id": 23,
+    "color": "blue",
+    "category": "memories",
+    "message": "Every little moment with you becomes a memory I treasure."
+  },
+  {
+    "id": 24,
+    "color": "yellow",
+    "category": "encouragement",
+    "message": "I hope one day you see yourself through my eyes, because you're incredible."
+  },
+  {
+    "id": 25,
+    "color": "pink",
+    "category": "love",
+    "message": "I'd find you and fall in love with you in every universe."
+  },
+  {
+    "id": 26,
+    "color": "purple",
+    "category": "future",
+    "message": "I can't wait to make a lifetime of memories with you."
+  },
+  {
+    "id": 27,
+    "color": "green",
+    "category": "gratitude",
+    "message": "Thank you for being my safe place and my biggest comfort."
+  },
+  {
+    "id": 28,
+    "color": "yellow",
+    "category": "encouragement",
+    "message": "I'm always in your corner, cheering you on."
+  },
+  {
+    "id": 29,
+    "color": "pink",
+    "category": "love",
+    "message": "I fall in love with you a little more every single day."
+  },
+  {
+    "id": 30,
+    "color": "purple",
+    "category": "christmas",
+    "message": "You're the best gift I could ever receive."
+  },
+  {
+    "id": 31,
+    "color": "pink",
+    "category": "love",
+    "message": "Even forever wouldn't feel like enough time with you."
+  },
+  {
+    "id": 32,
+    "color": "purple",
+    "category": "future",
+    "message": "No matter where life takes us, I want to experience it with you."
   }
 ]
